@@ -4,7 +4,7 @@ Nesta Wiki você encontrará informações sobre nossa comunidade e estará pron
 
 ## Informações sobre nossa comunidade ##
 
-| [Quem Somos](https://github.com/OpenDevUFCG/OpenDevUFCG/wiki/Quem-Somos) 🐝  | [Como Funcionamos]() :busts_in_silhouette: | [Doações]() :heart:| Contato :crystal_ball:
+| [Quem Somos](https://github.com/OpenDevUFCG/OpenDevUFCG/wiki/Quem-Somos) 🐝  | [Como Funcionamos]() :busts_in_silhouette: | [Doações]() :heart:| [Contato!](https://github.com/OpenDevUFCG/OpenDevUFCG/wiki/Fala-com-a-gente) :crystal_ball:
 :---: | :---: | :---: | :---:
 Quem são? Onde vivem? O que fazem? | Como nos organizamos e trabalhamos | Veja informações de como ajudar a gente com uma doação | Entre em contato com a gente!
 
@@ -14,7 +14,3 @@ Quem são? Onde vivem? O que fazem? | Como nos organizamos e trabalhamos | Veja 
 | [Contribuidor]() :hatching_chick:  | [Maintainer]() :hatched_chick:
 :---: | :---:
 Manual do contribuidor | Manual do Maintainer 
-
-## Conversa com a gente ##
-
-Entre no nosso chat do [gitter](https://gitter.im/OpenDevUFCG), sinta-se a vontade para tirar dúvidas ou pedir ajuda.
