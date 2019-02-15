@@ -2,13 +2,18 @@ Bem-vindo a **OpenDevUFCG**, comunidade que impulsiona Open Source na UFCG - Cam
 
 Nesta Wiki você encontrará informações sobre nossa comunidade e estará pronto para participar dela!
 
-## Conteúdo ##
+## Informações sobre nossa comunidade ##
 
-- ### [Quem Somos]()
-- ### [Como Funcionamos]()
-- ### [Contribuir]()
-- ### [Documentação]()
-- ### [Doe]()
+| [Quem Somos]() 🐝  | [Como Funcionamos]() :busts_in_silhouette: | [Doações]() :heart:| Contato :crystal_ball:
+:---: | :---: | :---: | :---:
+Quem são? Onde vivem? O que fazem? | Como nos organizamos e trabalhamos | Veja informações de como ajudar a gente com uma doação | Entre em contato com a gente!
+
+
+## Guias ##
+
+| [Contribuidor]() :hatching_chick:  | [Maintainer]() :hatched_chick:
+:---: | :---:
+Manual do contribuidor | Manual do Maintainer 
 
 ## Conversa com a gente ##
 
