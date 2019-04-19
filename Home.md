@@ -1,4 +1,4 @@
-Bem-vindo a **OpenDevUFCG**, comunidade que impulsiona Open Source na UFCG - Campina Grande.
+Bem-vindo a **OpenDevUFCG**, Comunidade voltada a incentivar a cultura open source no curso de Ciência da Computação da UFCG.
 
 Nesta Wiki você encontrará informações sobre nossa comunidade e estará pronto para participar dela!
 
